@@ -30,7 +30,7 @@ El objetivo principal es demostrar el manejo de JavaScript para controlar el tie
 ## Cómo ejecutar el proyecto
 1. Descargar o clonar el repositorio.
 2. Abrir el archivo `index.html` en cualquier navegador moderno.
-3. (Recomendado) Usar Live Server en Visual Studio Code para una mejor experiencia.
+
 
 ## Notas finales
 El proyecto está enfocado en la claridad del código y en un funcionamiento estable, más que en un diseño complejo o efectos visuales avanzados.
